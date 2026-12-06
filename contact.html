@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim & Rezervasyon | Roast & Bean Co.</title>
+    <!-- CSS dosyasını buraya bağlıyoruz -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern yazı tipi için Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Roast & Bean <span>Co.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="menu.html">Menü & Kahveler</a></li>
+                    <li><a href="contact.html" class="active">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SAYFA BAŞLIĞI -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Bize Ulaşın & Rezervasyon</h1>
+            <p>Taze kavrulmuş kahvemizin kokusunu paylaşmak, masa ayırtmak veya sorularınızı iletmek için buradayız.</p>
+        </div>
+    </section>
+
+    <!-- ANA İÇERİK: İLETİŞİM BİLGİLERİ VE FORM -->
+    <main class="container contact-section">
+        <div class="contact-grid">
+            
+            <!-- SOL TARAF: İLETİŞİM BİLGİLERİ -->
+            <div class="contact-info">
+                <h2>İletişim Bilgilerimiz</h2>
+                <p class="info-desc">Haftanın her günü taze kruvasanlarımız ve özel harman kahvelerimizle hizmetinizdeyiz.</p>
+
+                <div class="info-card">
+                    <div class="icon">📍</div>
+                    <div>
+                        <h3>Adresimiz</h3>
+                        <p>Bağdat Caddesi, No: 142/A, Kadıköy / İstanbul</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon">📞</div>
+                    <div>
+                        <h3>Telefon (Doğrudan Ara)</h3>
+                        <!-- tel: etiketi mobilde doğrudan arama ekranını açar -->
+                        <p><a href="tel:+902165550192">+90 (216) 555 01 92</a></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon">✉️</div>
+                    <div>
+                        <h3>E-Posta</h3>
+                        <!-- mailto: etiketi mail uygulamasını açar -->
+                        <p><a href="mailto:info@roastandbeanco.com">info@roastandbeanco.com</a></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon">🕒</div>
+                    <div>
+                        <h3>Çalışma Saatleri</h3>
+                        <p>Pazartesi - Cuma: 07:30 – 23:00</p>
+                        <p>Cumartesi - Pazar: 08:30 – 00:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SAĞ TARAF: İLETİŞİM & REZERVASYON FORMU -->
+            <div class="contact-form-wrapper">
+                <h2>Mesaj Gönder / Masa Ayırt</h2>
+                <form action="#" method="POST" class="contact-form">
+                    
+                    <div class="form-group">
+                        <label for="fullname">Adınız Soyadınız *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Örn: Ahmet Yılmaz" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-Posta Adresiniz *</label>
+                            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon Numaranız</label>
+                            <input type="tel" id="phone" name="phone" placeholder="05XX XXX XX XX">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Konu Seçiniz *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="rezervasyon">Masa Rezervasyonu</option>
+                            <option value="genel">Genel Soru & Öneri</option>
+                            <option value="etkinlik">Özel Etkinlik / Catering</option>
+                            <option value="isbirligi">Toptan Kahve & İş Birliği</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Tarih (Rezervasyon için)</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Kişi Sayısı</label>
+                            <input type="number" id="guests" name="guests" min="1" max="20" placeholder="Örn: 2">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız veya Özel İstekleriniz *</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Pencere kenarı masa, alerjen bilgisi veya sorunuzu buraya yazabilirsiniz..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Gönder</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- HARİTA BÖLÜMÜ -->
+        <section class="map-section">
+            <h2>Bizi Haritada Bulun</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3011.650490013083!2d29.02300731541345!3d40.98914897930268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab8679bfb3d31%3A0x7d75715e081dfa5c!2zS2FkxLFrw7Z5LCDEsHN0YW5idWw!5e0!3m2!1str!2str!4v1680000000000!5m2!1str!2str" 
+                    width="100%" 
+                    height="350" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- ALT BİLGİ (FOOTER) -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Roast & Bean Co. Tüm Hakları Saklıdır.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter / X</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
